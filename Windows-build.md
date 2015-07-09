@@ -1,8 +1,4 @@
-# Building Project Ascension
-
-The project is very much in alpha for now, but if you want to get involved, we'd love you to contribute! It's easier than you think to get everything up and running.
-
-## Windows
+## Building Project Ascension on Windows
 ### Dependencies
 - CMake
 
