@@ -1,4 +1,3 @@
-## Building Project Ascension on Windows
 ### Dependencies
 - CMake
 
