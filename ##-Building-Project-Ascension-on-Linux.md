@@ -1,4 +1,3 @@
-## Building Project Ascension on Windows
 ### Dependencies
 
 These dependencies can vary depending on your distribution. Use your distribution's package manager to install these.
