@@ -1,4 +1,4 @@
-### Dependencies
+## Dependencies
 
 These dependencies can vary depending on your distribution. Use your distribution's package manager to install these.
 
@@ -10,7 +10,7 @@ These dependencies can vary depending on your distribution. Use your distributio
     
     The client team uses git, but if you just want to test the project, you can download a [stable](https://github.com/Proj-Ascension/Client/archive/master.zip) or [unstable](https://github.com/Proj-Ascension/Client/archive/dev.zip) archive of the repo.
 
-### Process
+## Process
 
 1. Open a terminal
 2. Use `cd` to set the current directory to the place you cloned the git repository. (eg. `cd ~/dev/ProjectAscension`)
