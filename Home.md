@@ -1,4 +1,4 @@
-Welcome to the Client wiki!
+Welcome to the Project Ascension Client wiki!
 
 Feel free to check out the sidebar on the right for build docs for various operating systems.
 
