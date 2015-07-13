@@ -21,19 +21,35 @@
 - Project Ascension (duh)
     
     The client team uses git, but if you just want to test the project, you can download a [stable](https://github.com/Proj-Ascension/Client/archive/master.zip) or [unstable](https://github.com/Proj-Ascension/Client/archive/dev.zip) archive of the repo.
-### Process
-- Open Qt Creator
 
-<img src="http://i.imgur.com/f3dxjDt.png" height="400" width="600"/>
+## Process
 
-- Open project, navigate to where you unzipped the project & open CMakeLists.txt
+### Qt Creator
 
-<img src="http://i.imgur.com/1HKCMhx.png" height="400" width="600"/>
+1. Open Qt Creator
 
-- Run CMake without arguments (msvc on the left, mingw on the right)
+2. Open project, navigate to where you unzipped the project & open CMakeLists.txt
 
-<img src="http://i.imgur.com/JRvfqIZ.png" height="400" width="600"/> <img src="http://i.imgur.com/sFmzigS.png" height="400" width="600" />
+3. Run CMake without arguments.
 
-- Click the play button on the bottom left panel
+4. Click the play button on the bottom left panel, or press `Ctrl-R`
 
-<img src="http://i.imgur.com/5OdzWuq.png"/>
+### Visual Studio
+
+Currently, Visual Studio doesn't natively support CMake projects, so CMake needs to be run externally in order to get the Visual Studio project files.
+
+1. Open CMake GUI
+
+2. Locate the source directory (The root directory containing CMakeLists.txt) and the build directory (The root directory where you would like the binary to be compiled)
+
+3. Click "configure" and choose the correct Visual Studio version from the drop-down menu (ARM builds haven't been tested yet, but x86 & 64 work)
+
+4. Click "Add Entry" and add a variable called `CMAKE_PREFIX_PATH` of type `PATH` and direct it to the location where the Qt CMake files are installed (Default: C:\Qt\Qt<version>\<minor version>\msvc<version>\lib\cmake)
+
+5. Click "generate"
+
+6. Open "ProjectAscension.sln" (If it asks you to sign in, you don't need to)
+
+7. Open the Solution Explorer pane and right-click on `ZERO_CHECK` and `ALL_BUILD` and unload each one.
+
+8. `Ctrl-F5` or Debug->Run without debugging.
