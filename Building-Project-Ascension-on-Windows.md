@@ -24,6 +24,22 @@
 
 ## Process
 
+### CLion
+
+0. Install [msysgit](https://git-for-windows.github.io/) and make sure that you tick either the 2nd option or the 3rd option.
+
+1. Open CLion
+
+2. "Check out from version control" -> "Git"
+
+3. Input the Git URL
+
+4. Choose a directory to clone the repo to
+
+5. Open the directory
+
+6. Click play
+
 ### Qt Creator
 
 1. Open Qt Creator
@@ -44,7 +60,7 @@ Currently, Visual Studio doesn't natively support CMake projects, so CMake needs
 
 3. Click "configure" and choose the correct Visual Studio version from the drop-down menu (ARM builds haven't been tested yet, but x86 & 64 work)
 
-4. Click "Add Entry" and add a variable called `CMAKE_PREFIX_PATH` of type `PATH` and direct it to the location where the Qt CMake files are installed (Default: C:\Qt\Qt<version>\<minor version>\msvc<version>\lib\cmake)
+4. After it complains about not finding Qt, click "Add Entry" and add a variable called `CMAKE_PREFIX_PATH` of type `PATH` and direct it to the location where the Qt CMake files are installed (Default: C:\Qt\Qt<version>\<minor version>\msvc<version>\lib\cmake)
 
 5. Click "generate"
 
