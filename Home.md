@@ -1,9 +1,9 @@
 ### Horizon Launcher Client Repo Wiki
 
-Welcome to the Project Ascension Client wiki!
+Welcome to the wiki for the Horizon Launcher Client Repository.
 
-Feel free to check out the sidebar on the right for build docs for various operating systems.
+In this wiki includes documents on how to build the current code into a usable program for the various supported operating systems, currently supported games by the launcher's wizards, and (more) detailed contribution documents and other information.
 
-Once you've built, feel free to take a look at our [guide](https://github.com/Proj-Ascension/Client/blob/master/CONTRIBUTING.md) to contributing and get involved! 
+Join our Slack chat room to have a talk with the developers and other members of the team, as well as the community!
 
-If you encounter any issues or would like to submit a correction, feel free to stop by our [gitter](https://gitter.im/Proj-Ascension/Client?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge) room.
+[![Slack Status](http://horizonlauncher-slack.herokuapp.com/badge.svg)](http://slack.launchhorizon.com)
