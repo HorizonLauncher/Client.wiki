@@ -1,4 +1,4 @@
-# Horizon Launcher Client Repo Wiki
+## Horizon Launcher Client Repo Wiki
 
 Welcome to the Project Ascension Client wiki!
 
