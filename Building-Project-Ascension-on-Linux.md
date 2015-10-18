@@ -9,7 +9,7 @@ These dependencies can vary depending on your distribution. Use your distributio
 - Ninja (optional) 
 
     We use Ninja internally and on our travis builds, due to the speed advantanges, but normal GNU make works fine
-- Project Ascension (duh)
+- Horizon Launcher (duh)
     
     The client team uses git, but if you just want to test the project, you can download a [stable](https://github.com/HorizonLauncher/Client/archive/master.zip) or [unstable](https://github.com/HorizonLauncher/Client/archive/dev.zip) archive of the repo.
 
