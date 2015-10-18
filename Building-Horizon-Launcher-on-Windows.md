@@ -18,9 +18,9 @@
 
     Sadly, Microsoft doesn't distribute the tools necessary to build applications in the SDK, so you need full Visual Studio in order to compile. Thankfully, the [community](http://go.microsoft.com/fwlink/?LinkId=517284) edition compiles just fine, free of charge. You don't need any of the extra features, so feel free to untick everything.
 
-- Project Ascension (duh)
+- Horizon Launcher (duh)
     
-    The client team uses git, but if you just want to test the project, you can download a [stable](https://github.com/Proj-Ascension/Client/archive/master.zip) or [unstable](https://github.com/Proj-Ascension/Client/archive/dev.zip) archive of the repo.
+    The client team uses git, but if you just want to test the project, you can download a [stable](https://github.com/HorizonLauncher/Client/archive/master.zip) or [unstable](https://github.com/HorizonLauncher/Client/archive/dev.zip) archive of the repo.
 
 ## Process
 
@@ -64,7 +64,7 @@ Currently, Visual Studio doesn't natively support CMake projects, so CMake needs
 
 5. Click "generate"
 
-6. Open "ProjectAscension.sln" (If it asks you to sign in, you don't need to)
+6. Open "HorizonLauncher.sln" (If it asks you to sign in, you don't need to)
 
 7. Open the Solution Explorer pane and right-click on `ZERO_CHECK` and `ALL_BUILD` and unload each one.
 
