@@ -18,7 +18,7 @@
 
 ## Process
 
-1. Clone the directory somewhere on the filesystem `git clone https://www.github.com:/Proj-Ascension/Client -b dev`
+1. Clone the directory somewhere on the filesystem `git clone https://www.github.com:/HorizonLauncher/Client -b dev`
 2. Create a directory to keep build files separate from the rest of the source code `mkdir build; cd build`
 3. Either export `CMAKE_PREFIX_PATH=/path/to/qt/lib/cmake` in your `$HOME/.xprofile` or build with `cmake .. -DCMAKE_PREFIX_PATH=/path/to/qt/lib/cmake` (Default: /Users/\<username\>/Qt\<version\>/\<minor version\>/clang_64/lib/cmake)
 4. Compile with `make`
