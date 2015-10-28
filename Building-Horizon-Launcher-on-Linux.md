@@ -1,3 +1,4 @@
+[![Build Status](https://travis-ci.org/HorizonLauncher/Client.svg?branch=dev)](https://travis-ci.org/HorizonLauncher/Client)
 ## Dependencies
 
 These dependencies can vary depending on your distribution. Use your distribution's package manager to install these.
