@@ -1,3 +1,4 @@
+[![Build Status](https://travis-ci.org/HorizonLauncher/Client.svg?branch=dev)](https://travis-ci.org/HorizonLauncher/Client)
 ### Dependencies
 - CMake
 
