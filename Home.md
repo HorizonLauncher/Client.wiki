@@ -14,11 +14,11 @@ Horizon Launcher is an open-source and multiplatform game launcher whose intent 
 
 #### Community Links and Additional Information
 
-* [**Official Website - www.launchhorizon.com**](http://launchhorizon.com)
-* [**Official Public Slack Chatroom**](http://slack.launchhorizon.com/)
-* [**GitHub Organization and Repository**](https://github.com/HorizonLauncher)
-* [**Trello Board**](https://trello.com/b/dZNeamZX/horizon-launcher)
-* [**Twitter (@LauncherHorizon)**](http://twitter.com/LauncherHorizon)
-* [**Twitch.TV (@LaunchHorizon)**](http://twitch.tv/LaunchHorizon)
-* [**Google+/YouTube**](https://plus.google.com/b/102807603465167951771/102807603465167951771/posts)
-* [**Official Team Member Application Form**](https://docs.google.com/forms/d/1viDHG_D3KcZjhyJ_fiuNLjsEp_y3APNvsIpdVya34V8/viewform?usp=send_form)
+* [Official Website - www.launchhorizon.com**](http://launchhorizon.com)
+* [Official Public Slack Chatroom](http://slack.launchhorizon.com/)
+* [/r/LaunchHorizon Reddit Community](https://reddit.com/r/LaunchHorizon)
+* [Trello Board](https://trello.com/b/dZNeamZX/horizon-launcher)
+* [Twitter (@LauncherHorizon)](http://twitter.com/LauncherHorizon)
+* [Twitch.TV (@LaunchHorizon)](http://twitch.tv/LaunchHorizon)
+* [Google+/YouTube](https://plus.google.com/b/102807603465167951771/102807603465167951771/posts)
+* [Official Team Member Application Form](https://docs.google.com/forms/d/1viDHG_D3KcZjhyJ_fiuNLjsEp_y3APNvsIpdVya34V8/viewform?usp=send_form)
