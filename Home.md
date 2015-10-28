@@ -14,7 +14,7 @@ Horizon Launcher is an open-source and multiplatform game launcher whose intent 
 
 #### Community Links and Additional Information
 
-* [Official Website - www.launchhorizon.com**](http://launchhorizon.com)
+* [Official Website - www.launchhorizon.com](http://launchhorizon.com)
 * [Official Public Slack Chatroom](http://slack.launchhorizon.com/)
 * [/r/LaunchHorizon Reddit Community](https://reddit.com/r/LaunchHorizon)
 * [Trello Board](https://trello.com/b/dZNeamZX/horizon-launcher)
