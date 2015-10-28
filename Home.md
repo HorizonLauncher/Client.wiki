@@ -4,7 +4,7 @@ Welcome to the wiki for the Horizon Launcher Client Repository.
 
 In this wiki includes documents on how to build the current code into a usable program for the various supported operating systems, currently supported games by the launcher's wizards, and (more) detailed contribution documents and other information.
 
-### Horizon Launcher's Mission Statement
+#### Horizon Launcher's Mission Statement
 
 Horizon Launcher is an open-source and multiplatform game launcher whose intent is to provide an easy-to-use interface for game library storing, searching for game deals, and chatting with friends in a community interface. Using an account should be optional, and the player should be focused first. Horizon Launcher also intends to follow FOSS software standards and be as open/transparent as possible.
 
