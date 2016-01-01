@@ -2,7 +2,7 @@
 
 Welcome to the wiki for the Horizon Launcher Client Repository.
 
-In this wiki includes documents on how to build the current code into a usable program for the various supported operating systems, currently supported games by the launcher's wizards, and (more) detailed contribution documents and other information.
+In this wiki includes documents on how to build the current code into a usable program for the various supported operating  systems (Windows, Mac, Linux).
 
 Join our Slack chat room (using the button below) to talk with the developers and other members of the team, as well as the community!
 
