@@ -15,10 +15,6 @@
     Depending on which compiler you want to use ([mingw](https://en.wikipedia.org/wiki/MSYS) or [msvc](https://en.wikipedia.org/wiki/Visual_C%2B%2B)), you'll need to install a version of Qt that is compatible with your setup. Currently, we're primarily targeting msvc but mingw doesn't require you to install Visual Studio, and there's an [issue](https://github.com/Proj-Ascension/Client/issues/52) with tray icons on mingw. Nevertheless, instructions are exactly the same for both so we will leave the decision up to you.
     - Install the qt version from [this](http://www.qt.io/download-open-source/#section-2) list. (If installing the mingw version, make sure it's checked under Tools->mingw-(version))
 
-- MSVC (if applicable)
-
-    Sadly, Microsoft doesn't distribute the tools necessary to build applications in the SDK, so you need full Visual Studio in order to compile. Thankfully, the [community](http://go.microsoft.com/fwlink/?LinkId=517284) edition compiles just fine, free of charge. You don't need any of the extra features, so feel free to untick everything.
-
 - Horizon Launcher (duh)
     
     The client team uses git, but if you just want to test the project, you can download a [stable](https://github.com/HorizonLauncher/Client/archive/master.zip) or [unstable](https://github.com/HorizonLauncher/Client/archive/dev.zip) archive of the repo.
