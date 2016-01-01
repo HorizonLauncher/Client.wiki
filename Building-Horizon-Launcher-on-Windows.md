@@ -46,26 +46,3 @@
 3. Run CMake without arguments.
 
 4. Click the play button on the bottom left panel, or press `Ctrl-R`
-
-### Visual Studio
-
-Currently, Visual Studio doesn't natively support CMake projects, so CMake needs to be run externally in order to get the Visual Studio project files.
-Also, Qt has prebuilt binaries for Visual Studio 2013, so you can use Visual Studio 2013 or compile Qt for your Visual Studio.
-
-1. Open CMake GUI
-
-2. Locate the source directory (The root directory containing CMakeLists.txt) and the build directory (The root directory where you would like the binary to be compiled)
-
-3. Click "configure" and choose the correct Visual Studio version from the drop-down menu (ARM builds haven't been tested yet, but x86 & 64 work)
-
-4. After it complains about not finding Qt, click "Add Entry" and add a variable called `CMAKE_PREFIX_PATH` of type `PATH` and direct it to the location where the Qt CMake files are installed (Default: C:\Qt\Qt<version>\<minor version>\msvc<version>\lib\cmake)
-
-5. Add 2 more entries, one would be a variable called `BOOST_INCLUDEDIR` of type `PATH` and you should direct it to the location of your Boost's instalation (Default: C:\Boost), the 2nd entry would be named `BOOST_LIBRARYDIR` and it should direct to the Boost's MSVC libraries (Default C:\Boost\lib64-msvc-14.0).
-
-6. Click "generate"
-
-7. Open "HorizonLauncher.sln" (If it asks you to sign in, you don't need to)
-
-8. Open the Solution Explorer pane and right-click on `ZERO_CHECK` and `ALL_BUILD` and unload each one.
-
-9. `Ctrl-F5` or Debug->Run without debugging
