@@ -1,4 +1,8 @@
 [![Build Status](https://travis-ci.org/HorizonLauncher/Client.svg?branch=dev)](https://travis-ci.org/HorizonLauncher/Client)
+
+There are snapshot builds available for OS X- [check out this page for more information](https://github.com/HorizonLauncher/Client/releases).
+
+
 ## Dependencies
 
 - XCode
