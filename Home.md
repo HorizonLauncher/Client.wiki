@@ -2,7 +2,9 @@
 
 Welcome to the wiki for the Horizon Launcher Client Repository.
 
-In this wiki includes documents on how to build the current code into a usable program for the various supported operating  systems (Windows, Mac, Linux).
+In this wiki includes documents on how to build the current code into a usable program for the various supported operating  systems (Windows, Mac, Linux). 
+
+Please note there are snapshot builds (which are already compiled) available for download [here](https://github.com/HorizonLauncher/Client/releases) on Windows and Mac.
 
 Join our Slack chat room (using the button below) to talk with the developers and other members of the team, as well as the community!
 
