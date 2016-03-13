@@ -1,4 +1,5 @@
 [![Build Status](https://travis-ci.org/HorizonLauncher/Client.svg?branch=dev)](https://travis-ci.org/HorizonLauncher/Client)
+
 ## Dependencies
 
 These dependencies can vary depending on your distribution. Use your distribution's package manager to install these.
@@ -9,8 +10,8 @@ These dependencies can vary depending on your distribution. Use your distributio
 - GCC 4.8 or higher, clang 3.1 or higher (just get C++11 support)
 - Ninja (optional) 
 
-    We use Ninja internally and on our travis builds, due to the speed advantanges, but normal GNU make works fine
-- Horizon Launcher (duh)
+    We use Ninja internally and on our Travis builds, due to the speed advantages, but normal GNU make works fine
+- Horizon Launcher
     
     The client team uses git, but if you just want to test the project, you can download a [stable](https://github.com/HorizonLauncher/Client/archive/master.zip) or [unstable](https://github.com/HorizonLauncher/Client/archive/dev.zip) archive of the repo.
 
