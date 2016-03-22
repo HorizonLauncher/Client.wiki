@@ -24,6 +24,16 @@ There are snapshot builds available for Windows- [check out this page for more i
 
 ## Process
 
+### Qt Creator
+
+1. Open Qt Creator
+
+2. Open project, navigate to where you unzipped the project & open CMakeLists.txt
+
+3. Run CMake without arguments.
+
+4. Click the play button on the bottom left panel, or press `Ctrl-R`
+
 ### CLion
 
 0. Install [msysgit](https://git-for-windows.github.io/) and make sure that you tick either the 2nd option or the 3rd option.
@@ -39,13 +49,3 @@ There are snapshot builds available for Windows- [check out this page for more i
 5. Open the directory
 
 6. Click play
-
-### Qt Creator
-
-1. Open Qt Creator
-
-2. Open project, navigate to where you unzipped the project & open CMakeLists.txt
-
-3. Run CMake without arguments.
-
-4. Click the play button on the bottom left panel, or press `Ctrl-R`
