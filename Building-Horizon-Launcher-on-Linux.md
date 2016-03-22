@@ -6,20 +6,32 @@ These dependencies can vary depending on your distribution. Use your distributio
 
 - CMake
 - Boost
-- Qt5
-- GCC 4.8 or higher, clang 3.1 or higher (just get C++11 support)
-- Ninja (optional) 
-
-    We use Ninja internally and on our Travis builds, due to the speed advantages, but normal GNU make works fine
+- Qt5:
+ - Qt5Widgets
+ - Qt5Core
+ - Qt5Gui
+ - Qt5Network
+ - Qt5WebKit
+ - Qt5WebKitWidgets
+ - Qt5Sql
+ - Qt5LinguistTools
+- A C++ compiler with C++11 support (GCC 4.8 or higher, clang 3.1 or higher)
+- Ninja (optional)
+ - Ninja is faster than GNU make but normal GNU make works fine.
 - Horizon Launcher
-    
-    The client team uses git, but if you just want to test the project, you can download a [stable](https://github.com/HorizonLauncher/Client/archive/master.zip) or [unstable](https://github.com/HorizonLauncher/Client/archive/dev.zip) archive of the repo.
+ - You can clone the repository using [Git](https://git-scm.com/) for easy updates, or if you just want a simple zip you can [download one.](https://github.com/HorizonLauncher/Client/archive/dev.zip)
 
 ## Process
 
 1. Open a terminal
 2. Use `cd` to set the current directory to the place you cloned the git repository. (eg. `cd ~/dev/HorizonLauncher`)
-3. Create a build folder, so you can keep your git repository clean. (eg. `mkdir build`)
-4. `cd` into the build folder.
-5. Run `cmake HL_REPO`, replacing HL_REPO with the location of the git repository. (or `cmake HL_REPO -G "Ninja")
-6. `make -j$(expr $(nproc) + 1) -l$(nproc)` (or `ninja`)
+3. Create a new `build` directory to keep your working directory clean and cd into it:  
+    `mkdir build && cd build`
+4. Run CMake:  
+    Using GNU Make: `cmake ..`  
+    Using Ninja: `cmake .. -G Ninja`
+5. Build Horizon:  
+    Using GNU Make: `make -j$(expr $(nproc) + 1) -l$(nproc)`  
+    Using Ninja:  `ninja`
+6. Run it:  
+    `./HorizonLauncher`
