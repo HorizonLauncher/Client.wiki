@@ -8,9 +8,9 @@
 
 These dependencies can vary depending on your distribution. **Use your distribution's package manager to install these.**
 
-- CMake (`sudo apt-get install -y cmake`)
-- Boost (`sudo apt-get install -y libboost-all-dev`)
-- Qt5: (`sudo apt-get install -y qtbase5-dev qtdeclarative5-dev libqt5webkit5-dev libqt5gui5 qttools5-dev-tools qttools5-dev`)
+- CMake
+- Boost
+- Qt5:
  - Qt5Widgets
  - Qt5Core
  - Qt5Gui
