@@ -1,6 +1,6 @@
 [![Build Status](https://travis-ci.org/HorizonLauncher/Client.svg?branch=dev)](https://travis-ci.org/HorizonLauncher/Client)
 
-## Watch our Linux Build Tutorial Video
+# Watch our Linux Build Tutorial Video
 
 [![Thumbnail](http://i.imgur.com/ZRhndv8.jpg)](https://www.youtube.com/watch?v=SejN6IDfoIY)
 
