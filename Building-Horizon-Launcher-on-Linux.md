@@ -2,7 +2,7 @@
 
 ## Watch our Linux Build Tutorial Video
 
-![Thumbnail](http://i.imgur.com/ZRhndv8.jpg)
+[![Thumbnail](http://i.imgur.com/ZRhndv8.jpg)](https://www.youtube.com/watch?v=SejN6IDfoIY)
 
 ## Dependencies
 
