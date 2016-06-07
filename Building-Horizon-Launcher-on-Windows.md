@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/HorizonLauncher/Client.svg?branch=dev)](https://travis-ci.org/HorizonLauncher/Client)
+[![Build Status](http://builds.thomasross.io/badge?builder=windowsbuild)](http://builds.thomasross.io)
 
 There are snapshot builds available for Windows- [check out this page for more information](https://github.com/HorizonLauncher/Client/releases).
 
