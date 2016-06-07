@@ -1,4 +1,4 @@
-[![Build Status](http://builds.thomasross.io/badge?builder=build)](http://builds.thomasross.io)
+[![Build Status](http://builds.thomasross.io/badge?builder=linuxbuild)](http://builds.thomasross.io)
 
 ## Watch our Linux Build Tutorial Video
 
