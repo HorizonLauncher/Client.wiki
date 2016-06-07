@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/HorizonLauncher/Client.svg?branch=dev)](https://travis-ci.org/HorizonLauncher/Client)
+[![Build Status](http://builds.thomasross.io/badge?builder=build)](http://builds.thomasross.io)
 
 ## Watch our Linux Build Tutorial Video
 
