@@ -1,9 +1,5 @@
 ### Horizon Launcher Client Repo Wiki
 
-Windows Build Status: [![Linux Build Status](http://builds.thomasross.io/badge?builder=windowsbuild)](http://builds.thomasross.io)
-
-Linux Build Status: [![Linux Build Status](http://builds.thomasross.io/badge?builder=linuxbuild)](http://builds.thomasross.io)  
-
 Welcome to the wiki for the Horizon Launcher Client! In this wiki includes documents on how to build the current client code into a usable program for the various supported operating systems (Windows, Mac, and Linux).
 
 For Windows and Mac, we have snapshot builds that are already built available for download [here](https://github.com/HorizonLauncher/Client/releases). We also have build tutorials [on our YouTube channel](https://www.youtube.com/channel/UCeaZmVV1AjnBnMNfJGb7r0g) to make it easier for you to get started and use Horizon Launcher!
