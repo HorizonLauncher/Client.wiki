@@ -7,7 +7,7 @@ There are snapshot builds available for OS X- [check out this page for more info
 
     Install this from [the app store](https://itunes.apple.com/gb/app/xcode/id497799835?mt=12). XCode itself isn't needed, but the tools it installs are required. [Yosemite](https://itunes.apple.com/gb/app/os-x-yosemite/id915041082?mt=12) is required to install the latest version of XCode, previous versions _may_ work but aren't supported.
 
-If you wish to install the XCode tools without XCode itself, open up a terminal and enter `xcode-select --install`.
+    If you wish to install the XCode tools without XCode itself, open up a terminal and enter `xcode-select --install`.
 
 - CMake
 
